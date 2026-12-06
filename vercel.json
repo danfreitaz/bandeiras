@@ -1,0 +1,1 @@
+{"version":2,"functions":{"api/game.js":{"includeFiles":"public/flags/**"}},"rewrites":[{"source":"/sala/:code","destination":"/"}],"headers":[{"source":"/flags/:path*","headers":[{"key":"Cache-Control","value":"public, max-age=604800"}]}]}

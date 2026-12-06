@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+tmp=$(mktemp)
+trap 'rm -f "$tmp"' EXIT
+curl -fLs https://flagcdn.com/svg.zip -o "$tmp"
+unzip -oq "$tmp" -d public/flags
+node scripts/catalog.js
