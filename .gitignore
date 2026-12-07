@@ -3,3 +3,6 @@ node_modules/
 .vercel/
 
 public/flags/*.svg
+public/catalogs.json
+public/fontes.html
+scripts/__pycache__/

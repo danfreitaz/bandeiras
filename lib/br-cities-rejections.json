@@ -1,0 +1,632 @@
+[
+  {
+    "ibgeId": "1304062",
+    "name": "Tabatinga",
+    "candidate": "",
+    "reason": "revisão visual: foto com tecido ondulado ou sem campo completo"
+  },
+  {
+    "ibgeId": "1600402",
+    "name": "Mazagão",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "1705508",
+    "name": "Colinas do Tocantins",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "2111201",
+    "name": "São José de Ribamar",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "2200400",
+    "name": "Altos",
+    "candidate": "File:Bandeira de altos.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/a/af/Bandeira_de_altos.jpg"
+  },
+  {
+    "ibgeId": "2201200",
+    "name": "Barras",
+    "candidate": "File:Bandeira Barras -PI.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/8/87/Bandeira_Barras_-PI.jpg"
+  },
+  {
+    "ibgeId": "2202208",
+    "name": "Campo Maior",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "2203909",
+    "name": "Floriano",
+    "candidate": "File:Bandeira de Floriano.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/4/41/Bandeira_de_Floriano.jpg"
+  },
+  {
+    "ibgeId": "2304202",
+    "name": "Crato",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "2304400",
+    "name": "Fortaleza",
+    "candidate": "File:Bandeira de Fortaleza.svg",
+    "reason": "SVG ativo"
+  },
+  {
+    "ibgeId": "2313401",
+    "name": "Tianguá",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "2400208",
+    "name": "Assú",
+    "candidate": "",
+    "reason": "revisão visual: foto com tecido ondulado ou sem campo completo"
+  },
+  {
+    "ibgeId": "2400208",
+    "name": "Assú",
+    "candidate": "File:Bandeira Oficial Assu-RN.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Bandeira_Oficial_Assu-RN.svg"
+  },
+  {
+    "ibgeId": "2412005",
+    "name": "São Gonçalo do Amarante",
+    "candidate": "",
+    "reason": "revisão visual: foto com tecido ondulado ou sem campo completo"
+  },
+  {
+    "ibgeId": "2513703",
+    "name": "Santa Rita",
+    "candidate": "File:Bandeira Santa Rita c%C3%B3pia.jpg",
+    "reason": "sem arquivo no Commons"
+  },
+  {
+    "ibgeId": "2602902",
+    "name": "Cabo de Santo Agostinho",
+    "candidate": "File:BANDEIRA DO CABO DE SANTO AGOSTINHO.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/2/24/BANDEIRA_DO_CABO_DE_SANTO_AGOSTINHO.svg"
+  },
+  {
+    "ibgeId": "2603454",
+    "name": "Camaragibe",
+    "candidate": "File:BANDEIRA DE CAMARAGIBE.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/9/97/BANDEIRA_DE_CAMARAGIBE.svg"
+  },
+  {
+    "ibgeId": "2609600",
+    "name": "Olinda",
+    "candidate": "File:Bandeira de Olinda.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Bandeira_de_Olinda.png"
+  },
+  {
+    "ibgeId": "2610707",
+    "name": "Paulista",
+    "candidate": "File:BandeiraPaulistaPE.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/5/5d/BandeiraPaulistaPE.png"
+  },
+  {
+    "ibgeId": "2704708",
+    "name": "Marechal Deodoro",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "2802106",
+    "name": "Estância",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "2806701",
+    "name": "São Cristóvão",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "2919207",
+    "name": "Lauro de Freitas",
+    "candidate": "File:Bandeira-de-Lauro-de-Freitas1.jpg",
+    "reason": "licença sem confirmação de reúso: Attribution"
+  },
+  {
+    "ibgeId": "3106705",
+    "name": "Betim",
+    "candidate": "File:BandeiraBetim.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/5/5e/BandeiraBetim.svg"
+  },
+  {
+    "ibgeId": "3118304",
+    "name": "Conselheiro Lafaiete",
+    "candidate": "File:Bandeira-conselheirolafaiete.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/5/51/Bandeira-conselheirolafaiete.png"
+  },
+  {
+    "ibgeId": "3127701",
+    "name": "Governador Valadares",
+    "candidate": "File:Bandeira de Governador Valadares.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bandeira_de_Governador_Valadares.svg"
+  },
+  {
+    "ibgeId": "3154606",
+    "name": "Ribeirão das Neves",
+    "candidate": "File:Bandeira de Ribeirão das Neves, MG.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Bandeira_de_Ribeir%C3%A3o_das_Neves%2C_MG.png"
+  },
+  {
+    "ibgeId": "3167202",
+    "name": "Sete Lagoas",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "3170107",
+    "name": "Uberaba",
+    "candidate": "File:BandeiraUberaba.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/c/c2/BandeiraUberaba.jpg"
+  },
+  {
+    "ibgeId": "3200607",
+    "name": "Aracruz",
+    "candidate": "File:Bandeira aracruz es.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Bandeira_aracruz_es.png"
+  },
+  {
+    "ibgeId": "3201506",
+    "name": "Colatina",
+    "candidate": "File:Bandeira-colatina.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/0/07/Bandeira-colatina.png"
+  },
+  {
+    "ibgeId": "3202405",
+    "name": "Guarapari",
+    "candidate": "File:Bandeira nova de Guarapari.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/2/25/Bandeira_nova_de_Guarapari.png"
+  },
+  {
+    "ibgeId": "3203205",
+    "name": "Linhares",
+    "candidate": "File:Bandeira linhares.png",
+    "reason": "licença sem confirmação de reúso: GPL"
+  },
+  {
+    "ibgeId": "3204906",
+    "name": "São Mateus",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "3205002",
+    "name": "Serra",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "3205101",
+    "name": "Viana",
+    "candidate": "File:Bandeira-viana-es.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Bandeira-viana-es.jpg"
+  },
+  {
+    "ibgeId": "3300456",
+    "name": "Belford Roxo",
+    "candidate": "File:BR Bandeira Novo Brasão.jpg",
+    "reason": "título sinaliza variante ou brasão"
+  },
+  {
+    "ibgeId": "3300456",
+    "name": "Belford Roxo",
+    "candidate": "File:Bandeira oficial de Belford Roxo.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Bandeira_oficial_de_Belford_Roxo.jpg"
+  },
+  {
+    "ibgeId": "3301009",
+    "name": "Campos dos Goytacazes",
+    "candidate": "File:Bandeira de Campos dos Goytacazes.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bandeira_de_Campos_dos_Goytacazes.png"
+  },
+  {
+    "ibgeId": "3302403",
+    "name": "Macaé",
+    "candidate": "File:Bandeira-macae.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/4/49/Bandeira-macae.svg"
+  },
+  {
+    "ibgeId": "3302858",
+    "name": "Mesquita",
+    "candidate": "File:Bandeira de Mesquita (Rio de Janeiro).svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/3/36/Bandeira_de_Mesquita_%28Rio_de_Janeiro%29.svg"
+  },
+  {
+    "ibgeId": "3304904",
+    "name": "São Gonçalo",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "3305109",
+    "name": "São João de Meriti",
+    "candidate": "File:Bandeira-saojoaodemeriti.JPG",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Bandeira-saojoaodemeriti.JPG"
+  },
+  {
+    "ibgeId": "3305802",
+    "name": "Teresópolis",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "3505708",
+    "name": "Barueri",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "3506003",
+    "name": "Bauru",
+    "candidate": "File:Bandeira de Bauru - SP.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Bandeira_de_Bauru_-_SP.svg"
+  },
+  {
+    "ibgeId": "3510609",
+    "name": "Carapicuíba",
+    "candidate": "File:Bandeira de Carapicuiba.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Bandeira_de_Carapicuiba.svg"
+  },
+  {
+    "ibgeId": "3513801",
+    "name": "Diadema",
+    "candidate": "File:Bandeira de Diadema - SP.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/6/62/Bandeira_de_Diadema_-_SP.svg"
+  },
+  {
+    "ibgeId": "3516200",
+    "name": "Franca",
+    "candidate": "File:Bandeira da cidade de Franca.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/9/91/Bandeira_da_cidade_de_Franca.jpg"
+  },
+  {
+    "ibgeId": "3516200",
+    "name": "Franca",
+    "candidate": "File:Bandeira franca.PNG",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/7/76/Bandeira_franca.PNG"
+  },
+  {
+    "ibgeId": "3518800",
+    "name": "Guarulhos",
+    "candidate": "File:Bandeira de Guarulhos.svg",
+    "reason": "SVG ativo"
+  },
+  {
+    "ibgeId": "3529401",
+    "name": "Mauá",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "3530607",
+    "name": "Mogi das Cruzes",
+    "candidate": "File:Band MCruzes.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/3/32/Band_MCruzes.jpg"
+  },
+  {
+    "ibgeId": "3534401",
+    "name": "Osasco",
+    "candidate": "File:Bandeira de Osasco.svg",
+    "reason": "referência externa ou evento"
+  },
+  {
+    "ibgeId": "3538709",
+    "name": "Piracicaba",
+    "candidate": "File:Bandeira de Piracicaba - SP.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bandeira_de_Piracicaba_-_SP.svg"
+  },
+  {
+    "ibgeId": "3548500",
+    "name": "Santos",
+    "candidate": "File:Bandeira de Santos (São Paulo).svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Bandeira_de_Santos_%28S%C3%A3o_Paulo%29.svg"
+  },
+  {
+    "ibgeId": "4100400",
+    "name": "Almirante Tamandaré",
+    "candidate": "File:Bandeira almirante tamandare.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Bandeira_almirante_tamandare.jpg"
+  },
+  {
+    "ibgeId": "4101507",
+    "name": "Arapongas",
+    "candidate": "File:Bandeira do municipio de Arapongas.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/9/91/Bandeira_do_municipio_de_Arapongas.jpg"
+  },
+  {
+    "ibgeId": "4101804",
+    "name": "Araucária",
+    "candidate": "File:Bandeira araucaria.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Bandeira_araucaria.jpg"
+  },
+  {
+    "ibgeId": "4103701",
+    "name": "Cambé",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "4104808",
+    "name": "Cascavel",
+    "candidate": "File:Flag of Cascavel, PR.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Flag_of_Cascavel%2C_PR.jpg"
+  },
+  {
+    "ibgeId": "4105508",
+    "name": "Cianorte",
+    "candidate": "File:Bandeira de Cianorte, PR.gif",
+    "reason": "dimensões inadequadas: 115×86"
+  },
+  {
+    "ibgeId": "4105805",
+    "name": "Colombo",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "4106407",
+    "name": "Cornélio Procópio",
+    "candidate": "File:Bandeira CornelioProcopio Parana Brasil.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Bandeira_CornelioProcopio_Parana_Brasil.svg"
+  },
+  {
+    "ibgeId": "4107652",
+    "name": "Fazenda Rio Grande",
+    "candidate": "File:Bandeira-fazendariogrande.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/0/03/Bandeira-fazendariogrande.jpg"
+  },
+  {
+    "ibgeId": "4108304",
+    "name": "Foz do Iguaçu",
+    "candidate": "File:BandeiraFozDoIguacu.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/c/c6/BandeiraFozDoIguacu.svg"
+  },
+  {
+    "ibgeId": "4109401",
+    "name": "Guarapuava",
+    "candidate": "File:Bandeira de guarapuava.jpeg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bandeira_de_guarapuava.jpeg"
+  },
+  {
+    "ibgeId": "4113700",
+    "name": "Londrina",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "4114609",
+    "name": "Marechal Cândido Rondon",
+    "candidate": "File:Bandeira de Marechal Cândido Rondon, PR.jpg",
+    "reason": "licença sem confirmação de reúso: Attribution"
+  },
+  {
+    "ibgeId": "4117503",
+    "name": "Paiçandu",
+    "candidate": "File:Bandeira Paiçandu.webp",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bandeira_Pai%C3%A7andu.webp"
+  },
+  {
+    "ibgeId": "4117503",
+    "name": "Paiçandu",
+    "candidate": "File:Bandeira paiçandu.jpg",
+    "reason": "dimensões inadequadas: 99×68"
+  },
+  {
+    "ibgeId": "4119152",
+    "name": "Pinhais",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "4119905",
+    "name": "Ponta Grossa",
+    "candidate": "File:Bandeira ponta grossa.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Bandeira_ponta_grossa.png"
+  },
+  {
+    "ibgeId": "4125506",
+    "name": "São José dos Pinhais",
+    "candidate": "File:Bandeira de São José dos Pinhais, PR.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bandeira_de_S%C3%A3o_Jos%C3%A9_dos_Pinhais%2C_PR.png"
+  },
+  {
+    "ibgeId": "4126256",
+    "name": "Sarandi",
+    "candidate": "File:Bandeira Sarandi.jpg",
+    "reason": "licença sem confirmação de reúso: Attribution"
+  },
+  {
+    "ibgeId": "4127700",
+    "name": "Toledo",
+    "candidate": "File:Bandeira Toledo.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/3/31/Bandeira_Toledo.jpg"
+  },
+  {
+    "ibgeId": "4202008",
+    "name": "Balneário Camboriú",
+    "candidate": "File:Bandeira de Balneário Camboriú - SC.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Bandeira_de_Balne%C3%A1rio_Cambori%C3%BA_-_SC.svg"
+  },
+  {
+    "ibgeId": "4203204",
+    "name": "Camboriú",
+    "candidate": "File:Bandeira Camboriu SantaCatarina Brasil.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bandeira_Camboriu_SantaCatarina_Brasil.svg"
+  },
+  {
+    "ibgeId": "4211306",
+    "name": "Navegantes",
+    "candidate": "File:Bandeira de Navegantes SVG.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Bandeira_de_Navegantes_SVG.svg"
+  },
+  {
+    "ibgeId": "4218707",
+    "name": "Tubarão",
+    "candidate": "File:Bandeira.tubarão.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Bandeira.tubar%C3%A3o.jpg"
+  },
+  {
+    "ibgeId": "4300604",
+    "name": "Alvorada",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "4307005",
+    "name": "Erechim",
+    "candidate": "File:Flag of Erechim RS.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/4/43/Flag_of_Erechim_RS.png"
+  },
+  {
+    "ibgeId": "4313409",
+    "name": "Novo Hamburgo",
+    "candidate": "File:Bandeira de Novo Hamburgo.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bandeira_de_Novo_Hamburgo.svg"
+  },
+  {
+    "ibgeId": "4314100",
+    "name": "Passo Fundo",
+    "candidate": "File:Bandeira-passofundo.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/6/63/Bandeira-passofundo.png"
+  },
+  {
+    "ibgeId": "4318705",
+    "name": "São Leopoldo",
+    "candidate": "File:Bandeira de São Leopoldo - RS.svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/7/77/Bandeira_de_S%C3%A3o_Leopoldo_-_RS.svg"
+  },
+  {
+    "ibgeId": "4323002",
+    "name": "Viamão",
+    "candidate": "File:Bandeira-viamão.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Bandeira-viam%C3%A3o.png"
+  },
+  {
+    "ibgeId": "5003306",
+    "name": "Coxim",
+    "candidate": "File:Bandeira Coxim.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/7/74/Bandeira_Coxim.png"
+  },
+  {
+    "ibgeId": "5005400",
+    "name": "Maracaju",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "5006200",
+    "name": "Nova Andradina",
+    "candidate": "",
+    "reason": "sem candidato identificado"
+  },
+  {
+    "ibgeId": "5006309",
+    "name": "Paranaíba",
+    "candidate": "File:1bandeiraparanaiba.png",
+    "reason": "dimensões inadequadas: 122×78"
+  },
+  {
+    "ibgeId": "5006309",
+    "name": "Paranaíba",
+    "candidate": "File:Bandeira de Paranaíba (MS).png",
+    "reason": "dimensões inadequadas: 122×78"
+  },
+  {
+    "ibgeId": "5007208",
+    "name": "Rio Brilhante",
+    "candidate": "File:Bandeira de Rio Brilhante.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Bandeira_de_Rio_Brilhante.jpg"
+  },
+  {
+    "ibgeId": "5100250",
+    "name": "Alta Floresta",
+    "candidate": "File:Bandeira de Alta Floresta.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/4/47/Bandeira_de_Alta_Floresta.jpg"
+  },
+  {
+    "ibgeId": "5101803",
+    "name": "Barra do Garças",
+    "candidate": "File:Bandeira Barra do Garcas.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/6/69/Bandeira_Barra_do_Garcas.jpg"
+  },
+  {
+    "ibgeId": "5101803",
+    "name": "Barra do Garças",
+    "candidate": "File:Bandeira de Barra do Garças.jpg",
+    "reason": "dimensões inadequadas: 119×77"
+  },
+  {
+    "ibgeId": "5102678",
+    "name": "Campo Verde",
+    "candidate": "File:Bandeira de Campo Verde.jpg",
+    "reason": "licença sem confirmação de reúso: Attribution"
+  },
+  {
+    "ibgeId": "5106224",
+    "name": "Nova Mutum",
+    "candidate": "",
+    "reason": "revisão visual: foto com tecido ondulado ou sem campo completo"
+  },
+  {
+    "ibgeId": "5106224",
+    "name": "Nova Mutum",
+    "candidate": "File:Bandeira de Nova Mutum (MT).svg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/d/db/Bandeira_de_Nova_Mutum_%28MT%29.svg"
+  },
+  {
+    "ibgeId": "5200258",
+    "name": "Águas Lindas de Goiás",
+    "candidate": "File:Bandeira de Águas Lindas de Goiás.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bandeira_de_%C3%81guas_Lindas_de_Goi%C3%A1s.png"
+  },
+  {
+    "ibgeId": "5201405",
+    "name": "Aparecida de Goiânia",
+    "candidate": "File:Bandeira de Aparecida de Goiânia.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/4/43/Bandeira_de_Aparecida_de_Goi%C3%A2nia.jpg"
+  },
+  {
+    "ibgeId": "5208004",
+    "name": "Formosa",
+    "candidate": "File:Bandeira de Formosa.jpg",
+    "reason": "licença sem confirmação de reúso: FAL"
+  },
+  {
+    "ibgeId": "5211909",
+    "name": "Jataí",
+    "candidate": "File:Bandeira jatai.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Bandeira_jatai.jpg"
+  },
+  {
+    "ibgeId": "5212501",
+    "name": "Luziânia",
+    "candidate": "File:Bandeira de Luziânia.png",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Bandeira_de_Luzi%C3%A2nia.png"
+  },
+  {
+    "ibgeId": "5215231",
+    "name": "Novo Gama",
+    "candidate": "File:Bandeira da Cidade de Novo Gama.jpg",
+    "reason": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Bandeira_da_Cidade_de_Novo_Gama.jpg"
+  },
+  {
+    "ibgeId": "4323002",
+    "name": "Viamão",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Viamao.jpg",
+    "reason": "Foto de bandeira tremulando"
+  }
+]
