@@ -13,7 +13,7 @@ Domínio atribuído: https://bandeiras-quiz.vercel.app (as quatro primeiras opç
 
 ## Cidades do Brasil
 
-O catálogo tem as 26 capitais estaduais, Brasília e cidades como Feira de Santana, Vitória da Conquista, Ilhéus, Santos, Campinas, Petrolina, Parintins e Gramado. Brasília usa a bandeira do Distrito Federal e o identificador IBGE 5300108.
+O catálogo tem as 26 capitais estaduais, Brasília e cidades como Feira de Santana, Vitória da Conquista, Ilhéus, Santos, Araraquara, Petrolina, Parintins e Gramado. Brasília usa a bandeira do Distrito Federal e o identificador IBGE 5300108.
 
 | Região | Total | Por UF |
 | --- | ---: | --- |
@@ -26,6 +26,8 @@ O catálogo tem as 26 capitais estaduais, Brasília e cidades como Feira de Sant
 A curadoria priorizou capitais, polos regionais e população dentro de cada UF no [Censo Demográfico 2022, tabela 4714](https://sidra.ibge.gov.br/tabela/4714). O [manifesto municipal](lib/br-cities.json) reúne os motivos da seleção, a identificação, os arquivos de origem, a revisão por hash e os créditos e licenças individuais. A identificação visual foi cruzada com a infocaixa do município ou com a ficha e a categoria do Commons. O [registro de descartes](lib/br-cities-rejections.json) guarda candidatos rejeitados e os motivos. A página `/fontes.html` é gerada pelo build.
 
 As bandeiras municipais são distribuídas como PNGs locais, com os originais referenciados no Commons. Para restaurar arquivos ausentes, execute `python scripts/import-city-flags.py --cache /caminho/para/cache [ID_IBGE ...]` com Pillow, lxml e Inkscape. O script compara o hash da origem e o do PNG antes de restaurar o ativo. O build usa os PNGs versionados.
+
+Bandeiras que exibiam o nome ou uma abreviação legível foram substituídas por outras da mesma UF. Para as cidades obrigatórias que precisavam de ajuste, [as máscaras](lib/city-flag-masks.json) cobrem apenas a inscrição durante a pergunta. A revelação e a ficha da fonte usam a bandeira sem essa cobertura.
 
 O [ranking de alternativas](lib/br-cities-similarity.json) é pré-calculado por `python scripts/rank-city-flags.py` com Pillow e NumPy. As alternativas usam cores e estrutura visual, com ajustes de curadoria e exclusão de pares quase idênticos. As rodadas cobrem as cinco regiões, priorizam bandeiras que ainda não apareceram no histórico recente da sessão e usam uma distribuição inicial de dificuldade de 30% fácil, 50% média e 20% difícil, ajustada ao acervo disponível. O nome das cidades aparece sempre com a UF nas alternativas.
 

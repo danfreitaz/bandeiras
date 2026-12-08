@@ -628,5 +628,539 @@
     "name": "Viamão",
     "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Viamao.jpg",
     "reason": "Foto de bandeira tremulando"
+  },
+  {
+    "ibgeId": "1100023",
+    "name": "Ariquemes",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Ariquemes_bandeira.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "1100049",
+    "name": "Cacoal",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Cacoal.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "1200609",
+    "name": "Tarauacá",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Tarauac%C3%A1.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "1301902",
+    "name": "Itacoatiara",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Itacoatiara_am.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "1302504",
+    "name": "Manacapuru",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Manacapuru.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "1502400",
+    "name": "Castanhal",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_castanhal.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "1506807",
+    "name": "Santarém",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Santarem.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "1709302",
+    "name": "Guaraí",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Guara%C3%AD.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "1709500",
+    "name": "Gurupi",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeiragurupi.JPG",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2100055",
+    "name": "Açailândia",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira-acailandia.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2101202",
+    "name": "Bacabal",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Bacabal.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2200400",
+    "name": "Altos",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_do_Munic%C3%ADpio_de_Altos.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2205508",
+    "name": "José de Freitas",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_municipio_Jose_de_Freitas-Piaui.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2211100",
+    "name": "União",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Uni%C3%A3o_-_PI.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2303709",
+    "name": "Caucaia",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Caucaia.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2305506",
+    "name": "Iguatu",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira-do-Munic%C3%ADpio-de-Iguat%C3%BA-Cear%C3%A1.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2307700",
+    "name": "Maranguape",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_maranguape_ce.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2312908",
+    "name": "Sobral",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_sobral.PNG",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2402006",
+    "name": "Caicó",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Caic%C3%B3_-_RN.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2403103",
+    "name": "Currais Novos",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_curraisnovos_rn.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2403608",
+    "name": "Extremoz",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Extremoz_-_RN_(OFICIAL).jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2407104",
+    "name": "Macaíba",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Maca%C3%ADba.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2513703",
+    "name": "Santa Rita",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Santa_Rita_PB.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2604106",
+    "name": "Caruaru",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Caruaru_Flag.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2607901",
+    "name": "Jaboatão dos Guararapes",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_JaboataodosGuararapes_Pernambuco_Brasil.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2702405",
+    "name": "Delmiro Gouveia",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Delmiro_Gouveia.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2707701",
+    "name": "Rio Largo",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Rio_Largo.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2708600",
+    "name": "São Miguel dos Campos",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_S%C3%A3o_Miguel_dos_Campos.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2800605",
+    "name": "Barra dos Coqueiros",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Barra_dos_Coqueiros.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2802908",
+    "name": "Itabaiana",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira-itabaiana-se.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2804805",
+    "name": "Nossa Senhora do Socorro",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_N._Sra._do_Socoro_Basico.JPG",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2910727",
+    "name": "Eunápolis",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_eunapolis.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2918407",
+    "name": "Juazeiro",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Juazeiro_Flag.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2924009",
+    "name": "Paulo Afonso",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Paulo_Afonso.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "2930709",
+    "name": "Simões Filho",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_do_munic%C3%ADpio_de_Sim%C3%B5es_Filho.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3106705",
+    "name": "Betim",
+    "candidate": "https://commons.wikimedia.org/wiki/File:BandeiraBetim.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3129806",
+    "name": "Ibirité",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Ibirit%C3%A9.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3131307",
+    "name": "Ipatinga",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Ipatinga.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3152501",
+    "name": "Pouso Alegre",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Pouso_Alegre.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3154606",
+    "name": "Ribeirão das Neves",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Ribeir%C3%A3o_das_Neves,_MG.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3201308",
+    "name": "Cariacica",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira-cariacica.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3201506",
+    "name": "Colatina",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira-colatina.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3202801",
+    "name": "Itapemirim",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Itapemirim.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3203205",
+    "name": "Linhares",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira-linhares.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3203320",
+    "name": "Marataízes",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira-marataizes.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3203908",
+    "name": "Nova Venécia",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Nova_Ven%C3%A9cia.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3204559",
+    "name": "Santa Maria de Jetibá",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Santa_Maria_de_Jetib%C3%A1_-_ES.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3205200",
+    "name": "Vila Velha",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Vila_Velha_(Esp%C3%ADrito_Santo).svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3300100",
+    "name": "Angra dos Reis",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Angra_dos_Reis.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3300704",
+    "name": "Cabo Frio",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_cabo_frio.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3301900",
+    "name": "Itaboraí",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Itabora%C3%AD.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3302502",
+    "name": "Magé",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Mag%C3%A9.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3302858",
+    "name": "Mesquita",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira-mesquita.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3303203",
+    "name": "Nilópolis",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Nilopolis.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3303401",
+    "name": "Nova Friburgo",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Oficial_de_Nova_Friburgo_-_RJ-PNG.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3303500",
+    "name": "Nova Iguaçu",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Nova_Igua%C3%A7u.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3304144",
+    "name": "Queimados",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Queimados.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3304524",
+    "name": "Rio das Ostras",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Oficial_de_Rio_das_Ostras.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3509502",
+    "name": "Campinas",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Campinas_city_flag.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3513009",
+    "name": "Cotia",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Cotia.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3526902",
+    "name": "Limeira",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Limeira_SaoPaulo_Brasil.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3541000",
+    "name": "Praia Grande",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Praia_Grande-SP.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3543402",
+    "name": "Ribeirão Preto",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Ribeir%C3%A3o_Preto.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3552403",
+    "name": "Sumaré",
+    "candidate": "https://commons.wikimedia.org/wiki/File:BandeiraSumare.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "3552502",
+    "name": "Suzano",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Suzano.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "4119509",
+    "name": "Piraquara",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Piraquara.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "4127700",
+    "name": "Toledo",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Toledo_PR.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "4202305",
+    "name": "Biguaçu",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Biguacu_SantaCatarina_Brasil.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "4202909",
+    "name": "Brusque",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Flag_of_Brusque_city_(Santa_Catarina).svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "4204202",
+    "name": "Chapecó",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_chapeco.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "4204608",
+    "name": "Criciúma",
+    "candidate": "https://commons.wikimedia.org/wiki/File:BandeiraCriciuma.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "4208302",
+    "name": "Itapema",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_do_munic%C3%ADpio_de_Itapema_(SC).svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "4209102",
+    "name": "Joinville",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Joinville.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "4211306",
+    "name": "Navegantes",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_navegantes.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "4215802",
+    "name": "São Bento do Sul",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Sao_Bento_do_Sul.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "4307005",
+    "name": "Erechim",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Flag_of_Erechim_RS.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "4309209",
+    "name": "Gravataí",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_gravatai.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "5002407",
+    "name": "Caarapó",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Caarapo_MatoGrossodoSul_Brasil.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "5002951",
+    "name": "Chapadão do Sul",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Chapadaodosul.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "5003207",
+    "name": "Corumbá",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_corumba_ms.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "5005707",
+    "name": "Naviraí",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira-Municipio-de-Navirai.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "5008305",
+    "name": "Três Lagoas",
+    "candidate": "https://commons.wikimedia.org/wiki/File:BandeiradeTresLagoas.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "5102637",
+    "name": "Campo Novo do Parecis",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Campo_Novo_do_Parecis.jpeg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "5105259",
+    "name": "Lucas do Rio Verde",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Lucas_do_Rio_Verde.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "5107909",
+    "name": "Sinop",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Flag_of_Sinop_(Mato_Grosso).png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "5201108",
+    "name": "Anápolis",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_An%C3%A1polis_-_GO.svg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "5215231",
+    "name": "Novo Gama",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Novo_Gama.jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "5217609",
+    "name": "Planaltina",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_De_Planaltina-GO.png",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
+  },
+  {
+    "ibgeId": "5218805",
+    "name": "Rio Verde",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Bandeira_Rio_Verde(Goi%C3%A1s).jpg",
+    "reason": "Nome ou abreviação da cidade legível durante a rodada"
   }
 ]

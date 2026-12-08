@@ -1,4 +1,5 @@
 const fs = require('node:fs');
+const masks = require('../lib/city-flag-masks.json');
 const {WORLD, BRASIL, catalogs} = require('../lib/catalogs');
 
 const escape = value => String(value).replace(/[&<>"']/g, character => ({
@@ -19,6 +20,7 @@ const records = [...catalogs[BRASIL].entries]
     <p><a href="${safeLink(city.sourcePage)}">Arquivo no Wikimedia Commons</a> ·
       <a href="${safeLink(city.licenseUrl)}">${escape(city.license)}</a></p>
     ${city.restrictions ? '<p class="help">O Commons indica restrições de uso ligadas ao símbolo. Consulte a ficha de origem.</p>' : ''}
+    ${masks[city.ibgeId] ? '<p class="help">A inscrição com o nome da cidade fica coberta durante a pergunta. A revelação mostra a bandeira sem essa cobertura.</p>' : ''}
     <p class="help">${escape(city.assetChanges)}${city.attribution && city.attribution !== city.author ? ' ' + escape(city.attribution) : ''}</p>
   </article>`).join('\n');
 

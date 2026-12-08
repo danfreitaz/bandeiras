@@ -18,11 +18,18 @@ function inspectFlag(catalogId,code,includeData=false){
       if(createHash('sha256').update(data).digest('hex')!==expected)throw Error('Checksum incorreto');
       inspected.set(code,revision);
     }
-    return {data,type:asset.type};
+    return {data,...asset};
   }catch(err){
     console.error('Bandeiras: falha ao carregar ativo',catalogId,code,err.code||err.message);
     return null;
   }
+}
+function drawQuestionFlag({data,type,width,height,mask}){
+  const scaledHeight=height*1000/width;
+  const paths=mask.map(({d,fill='none',stroke,width=0})=>(
+    `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${width}" stroke-linejoin="round"/>`
+  )).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 ${scaledHeight}"><image width="1000" height="${scaledHeight}" href="data:${type};base64,${data.toString('base64')}"/>${paths}</svg>`;
 }
 function checkActiveFlag(r,now){
   const q=r.phase==='question'?r.rounds[r.index]:null;
@@ -46,6 +53,12 @@ if(op==='flag'){
   if(!q)engine.fail('Imagem não encontrada.',404);
   const flag=inspectFlag(q.catalogId??catalogIdOf(room),q.code,true);
   if(!flag)engine.fail('Imagem não encontrada.',404);
+  if(flag.mask&&req.query.view!=='original'){
+    res.setHeader('Content-Type','image/svg+xml');
+    res.setHeader('Cache-Control','public, max-age=86400, immutable');
+    return res.send(drawQuestionFlag(flag));
+  }
+  if(flag.mask&&!engine.canShowOriginal(room,q))engine.fail('Imagem não encontrada.',404);
   res.setHeader('Content-Type',flag.type);
   res.setHeader('Cache-Control','public, max-age=86400, immutable');
   return res.send(flag.data);
