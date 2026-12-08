@@ -13,6 +13,8 @@ spec.loader.exec_module(vision)
 manifest_path = root / "lib/br-cities.json"
 cities = json.loads(manifest_path.read_text())
 by_id = {city["ibgeId"]: city for city in cities}
+
+# Masked flags keep the same fields and heraldry; use their original assets for visual similarity.
 signals = {city["ibgeId"]: vision.features(root / "public" / city["assetPath"].lstrip("/")) for city in cities}
 table = {}
 near_matches = {}
@@ -40,7 +42,7 @@ for city in cities:
     table[code] = sorted(scores, key=scores.get)[:12]
 
 # Recognizability and how closely the strongest distractors resemble the flag.
-non_capitals = [city for city in cities if not city["capital"] and not city.get("legibleName")]
+non_capitals = [city for city in cities if not city["capital"]]
 non_capitals.sort(key=lambda city: (
     np.log(city["population"]) + 7 * np.mean([
         vision.distance(signals[city["ibgeId"]], signals[other])
@@ -52,7 +54,7 @@ medium_end = easy + round(len(cities) * .5)
 for k, city in enumerate(non_capitals):
     city["difficulty"] = "easy" if k < easy else "medium" if k < medium_end else "hard"
 for city in cities:
-    if city["capital"] or city.get("legibleName"):
+    if city["capital"]:
         city["difficulty"] = "easy"
 
 for city in cities:

@@ -133,3 +133,34 @@ test('rooms persisted before the catalog change default to Países do mundo', ()
   engine.action(room, player, 'start', {}, now);
   assert(room.rounds.every(q => /^[A-Z]{2}$/.test(q.code)));
 });
+
+test('municipal inscriptions are masked in the question and restored on reveal', () => {
+  const masks = require('../lib/city-flag-masks.json');
+  assert(Object.hasOwn(masks, '1200401'));
+  assert(Object.hasOwn(masks, '2910800'));
+  for (const [id, paths] of Object.entries(masks)) {
+    assert(catalogs[BRASIL].byCode.has(id), id);
+    assert(paths.length > 0);
+    assert(paths.every(({d, stroke, width}) => d && /^#[a-f0-9]{6}$/i.test(stroke) && width > 0));
+  }
+  const now = 100000;
+  const {room} = engine.create('ABCD', 'Dan', now, [], BRASIL, true);
+  const player = room.players[0];
+  // Materialize all questions to select two specific flags without relying on chance.
+  const deck = engine.questions(catalogs[BRASIL].entries.length, [], BRASIL);
+  const [first, second] = ['1200401', '2910800'].map(id => deck.find(q => q.code === id));
+  Object.assign(room, {phase: 'question', total: 2, ends: now+15000, rounds: [first, second]});
+
+  const question = engine.view(room, player, now).round;
+  assert.match(question.flagUrl, /&view=question$/);
+  assert.equal(question.correct, undefined);
+  assert.equal(engine.canShowOriginal(room, first), false);
+  assert.equal(engine.canShowOriginal(room, second), false);
+
+  engine.action(room, player, 'vote', {roundId:first.id, choiceId:first.correct}, now);
+  const revealed = engine.view(room, player, now).round;
+  assert.match(revealed.flagUrl, /&view=original$/);
+  assert.match(revealed.nextFlagUrl, /&view=question$/);
+  assert.equal(engine.canShowOriginal(room, first), true);
+  assert.equal(engine.canShowOriginal(room, second), false);
+});
