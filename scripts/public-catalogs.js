@@ -1,10 +1,11 @@
 const fs = require('node:fs');
-const masks = require('../lib/city-flag-masks.json');
+const variants = require('../lib/city-flag-variants.json');
 const {WORLD, BRASIL, catalogs} = require('../lib/catalogs');
 
 const escape = value => String(value).replace(/[&<>"']/g, character => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 })[character]);
+const safeLocalAsset = value => /^\/flags\/br-cities\/\d{7}\.png$/.test(value) ? value : '#';
 const safeLink = value => escape(new URL(value).protocol === 'https:' ? value : '#');
 
 fs.writeFileSync('public/catalogs.json', JSON.stringify({
@@ -20,7 +21,7 @@ const records = [...catalogs[BRASIL].entries]
     <p><a href="${safeLink(city.sourcePage)}">Arquivo no Wikimedia Commons</a> ·
       <a href="${safeLink(city.licenseUrl)}">${escape(city.license)}</a></p>
     ${city.restrictions ? '<p class="help">O Commons indica restrições de uso ligadas ao símbolo. Consulte a ficha de origem.</p>' : ''}
-    ${masks[city.ibgeId] ? '<p class="help">A inscrição com o nome da cidade fica coberta durante a pergunta. A revelação mostra a bandeira sem essa cobertura.</p>' : ''}
+    ${variants[city.ibgeId] ? '<p class="help">A versão do jogo remove as inscrições. <a href="'+safeLocalAsset(city.assetPath)+'">Ver a bandeira antes do ajuste</a>.</p>' : ''}
     <p class="help">${escape(city.assetChanges)}${city.attribution && city.attribution !== city.author ? ' ' + escape(city.attribution) : ''}</p>
   </article>`).join('\n');
 

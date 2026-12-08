@@ -38,14 +38,16 @@ test('Brasil has distinct playable flags, the required cities and five or more m
     assert.match(city.licenseUrl, /^https:\/\//);
     assert(city.author && city.license && city.population > 0 && city.populationReference && city.verifiedAt);
     assert(['easy', 'medium', 'hard'].includes(city.difficulty));
-    const {path: assetPath, type} = flagAsset(BRASIL, city.ibgeId);
-    assert.equal(assetPath, '/flags/br-cities/' + city.ibgeId + '.png');
+    assert.equal(city.assetPath, '/flags/br-cities/' + city.ibgeId + '.png');
+    const original = fs.readFileSync(path.join('public', city.assetPath));
+    assert.equal(createHash('sha256').update(original).digest('hex'), city.sha256);
+    const {path: assetPath, type, sha256} = flagAsset(BRASIL, city.ibgeId);
     const asset = fs.readFileSync(path.join('public', assetPath));
     assert.equal(type, 'image/png');
     assert.equal(asset.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
     assert.equal(asset.readUInt32BE(16), city.width);
     assert.equal(asset.readUInt32BE(20), city.height);
-    assert.equal(createHash('sha256').update(asset).digest('hex'), city.sha256);
+    assert.equal(createHash('sha256').update(asset).digest('hex'), sha256);
   }
 });
 
@@ -134,33 +136,33 @@ test('rooms persisted before the catalog change default to Países do mundo', ()
   assert(room.rounds.every(q => /^[A-Z]{2}$/.test(q.code)));
 });
 
-test('municipal inscriptions are masked in the question and restored on reveal', () => {
-  const masks = require('../lib/city-flag-masks.json');
-  assert(Object.hasOwn(masks, '1200401'));
-  assert(Object.hasOwn(masks, '2910800'));
-  for (const [id, paths] of Object.entries(masks)) {
-    assert(catalogs[BRASIL].byCode.has(id), id);
-    assert(paths.length > 0);
-    assert(paths.every(({d, stroke, width}) => d && /^#[a-f0-9]{6}$/i.test(stroke) && width > 0));
+test('the game uses the same inscription-free municipal image in the question and reveal', () => {
+  const variants = require('../lib/city-flag-variants.json');
+  const reviewedAreas = require('../lib/city-flag-inscriptions.json');
+  assert.deepEqual(Object.keys(reviewedAreas).sort(), cities.map(city => city.ibgeId).sort());
+  assert.deepEqual(Object.keys(variants).sort(), Object.keys(reviewedAreas).filter(id => reviewedAreas[id].length).sort());
+  for (const id of ['1200401','1200500','2211001','2408102','2910800','4205407','5103403']) {
+    assert(Object.hasOwn(variants, id), id);
   }
+  for (const [id, sha256] of Object.entries(variants)) {
+    const city = catalogs[BRASIL].byCode.get(id);
+    assert(city, id);
+    assert.notEqual(sha256, city.sha256);
+    assert.equal(flagAsset(BRASIL, id).path, '/flags/br-cities/quiz/' + id + '.png');
+  }
+
   const now = 100000;
   const {room} = engine.create('ABCD', 'Dan', now, [], BRASIL, true);
   const player = room.players[0];
-  // Materialize all questions to select two specific flags without relying on chance.
   const deck = engine.questions(catalogs[BRASIL].entries.length, [], BRASIL);
   const [first, second] = ['1200401', '2910800'].map(id => deck.find(q => q.code === id));
-  Object.assign(room, {phase: 'question', total: 2, ends: now+15000, rounds: [first, second]});
-
+  Object.assign(room, {phase:'question', total:2, ends:now+15000, rounds:[first, second]});
   const question = engine.view(room, player, now).round;
-  assert.match(question.flagUrl, /&view=question$/);
+  assert.match(question.flagUrl, /&art=sem-texto$/);
   assert.equal(question.correct, undefined);
-  assert.equal(engine.canShowOriginal(room, first), false);
-  assert.equal(engine.canShowOriginal(room, second), false);
-
   engine.action(room, player, 'vote', {roundId:first.id, choiceId:first.correct}, now);
   const revealed = engine.view(room, player, now).round;
-  assert.match(revealed.flagUrl, /&view=original$/);
-  assert.match(revealed.nextFlagUrl, /&view=question$/);
-  assert.equal(engine.canShowOriginal(room, first), true);
-  assert.equal(engine.canShowOriginal(room, second), false);
+  assert.equal(revealed.flagUrl, question.flagUrl);
+  assert.match(revealed.nextFlagUrl, /&art=sem-texto$/);
+  assert.equal(revealed.correct, first.correct);
 });
